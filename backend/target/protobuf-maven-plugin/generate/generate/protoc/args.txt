@@ -1,0 +1,15 @@
+--java_out=/Users/m448/Desktop/rust-v1/suture/backend/target/generated-sources/protobuf
+--plugin=protoc-gen-0_cc3debf1ec5ca0e49867097ef20b9110959daa85=/Users/m448/Desktop/rust-v1/suture/backend/target/protobuf-maven-plugin/generate/generate/artifacts/protoc-gen-grpc-java-6169816badeeed3a3a5ba84a813912b444a5f093.exe
+--0_cc3debf1ec5ca0e49867097ef20b9110959daa85_out=/Users/m448/Desktop/rust-v1/suture/backend/target/generated-sources/protobuf
+--0_cc3debf1ec5ca0e49867097ef20b9110959daa85_opt=@generated=omit
+/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto/suture/schedule.proto
+/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto/suture/insights.proto
+/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto/suture/care.proto
+/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto/suture/billing.proto
+/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto/suture/identity.proto
+/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto/suture/common.proto
+--proto_path=/Users/m448/Desktop/rust-v1/suture/backend/src/main/proto
+--proto_path=/Users/m448/Desktop/rust-v1/suture/backend/target/protobuf-maven-plugin/generate/generate/archives/grpc-services-1.84.1-78a9fb8ee260d6e916eb3294db05f1fc97778801
+--proto_path=/Users/m448/Desktop/rust-v1/suture/backend/target/protobuf-maven-plugin/generate/generate/archives/proto-google-common-protos-2.64.1-7919fbd22c0ec5111e9cfa419f07bc2028b03a76
+--proto_path=/Users/m448/Desktop/rust-v1/suture/backend/target/protobuf-maven-plugin/generate/generate/archives/protobuf-java-util-4.36.2-fd8ad18c4c972fb03685ecf5ba783ac1c73e6b50
+--proto_path=/Users/m448/Desktop/rust-v1/suture/backend/target/protobuf-maven-plugin/generate/generate/archives/protobuf-java-4.36.2-96cc2e57560fd67b87ccda68f38fbf184b768c30

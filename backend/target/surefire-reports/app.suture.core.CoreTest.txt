@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: app.suture.core.CoreTest
+-------------------------------------------------------------------------------
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in app.suture.core.CoreTest
